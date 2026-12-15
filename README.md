@@ -43,7 +43,7 @@ The Amazon Sales Dashboard is an Excel-based data analytics project designed to 
 This project demonstrates the use of Microsoft Excel for data cleaning, analysis, visualization, and business reporting. It helps convert raw sales data into actionable insights that support better business decision-making.
 
 ## Screenshot 
-Amazon DashBoard-
+Amazon DashBoard-https://github.com/mahendra8688/Amazon-Sales-Dashboard/blob/main/Amazon%20DashBoard%20Screenshot%20.png
 
 ## Author
 Mahendra Varma |Junior Data Analyst | Excel | SQL | Power BI
